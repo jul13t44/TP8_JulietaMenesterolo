@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #b8f56b;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.contenedor1{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 60px 20px;
+}
+
+.tarjeta{
+    width: 200px;
+    background-color: #efefef;
+    padding: 20px;
+    text-align: center;
+}
+
+.tarjeta h2{
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.tarjeta p{
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.arriba img{
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.centro img{
+    width: 80px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.abajo img{
+    width: 80px;
+    margin-top: 15px;
+}
+
+.contenedor2{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 80px;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    gap: 15px;
+}
+
+.caja{
+    background-color: #efefef;
+    height: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.caja h2{
+    font-size: 22px;
+}
+
+.caja p{
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.caja img{
+    width: 80px;
+}
